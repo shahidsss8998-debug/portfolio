@@ -161,7 +161,7 @@ const Navbar = () => {
 
       {/* Right-Side Slide-Over Menu for Mobile & Tablet screens */}
       <aside
-        className={`fixed top-0 right-0 bottom-0 w-[280px] sm:w-[320px] bg-[#18191D] border-l border-[#292A30] z-50 p-6 flex flex-col justify-between shadow-2xl transform transition-transform duration-300 ease-in-out lg:hidden ${
+        className={`fixed top-0 right-0 bottom-0 w-70 sm:w-[320px] bg-[#18191D] border-l border-[#292A30] z-50 p-6 flex flex-col justify-between shadow-2xl transform transition-transform duration-300 ease-in-out lg:hidden ${
           isOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
         aria-label="Mobile and tablet navigation drawer"
