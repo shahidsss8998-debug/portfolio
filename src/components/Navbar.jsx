@@ -6,19 +6,19 @@ const Navbar = () => {
   const [activeSection, setActiveSection] = useState('hero');
 
   const navLinks = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Education', href: '#education' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Home', href: '#hero', num: '00' },
+    { name: 'About', href: '#about', num: '01' },
+    { name: 'Projects', href: '#projects', num: '02' },
+    { name: 'Skills', href: '#skills', num: '03' },
+    { name: 'Experience', href: '#experience', num: '04' },
+    { name: 'Education', href: '#education', num: '05' },
+    { name: 'Contact', href: '#contact', num: '06' },
   ];
 
-  // Track scroll position for header appearance
+  // Track scroll position for sticky background
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 25);
+      setScrolled(window.scrollY > 20);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
@@ -27,7 +27,7 @@ const Navbar = () => {
 
   // Track active section via IntersectionObserver
   useEffect(() => {
-    const sectionIds = ['hero', 'about', 'skills', 'projects', 'experience', 'education', 'contact'];
+    const sectionIds = ['hero', 'about', 'projects', 'skills', 'experience', 'education', 'contact'];
     const elements = sectionIds
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -49,120 +49,149 @@ const Navbar = () => {
     );
 
     elements.forEach((el) => observer.observe(el));
-
     return () => observer.disconnect();
   }, []);
 
+  // Lock body scroll and handle Escape key when mobile/tablet drawer is open
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setIsOpen(false);
+    };
+
+    if (isOpen) {
+      document.body.style.overflow = 'hidden';
+      window.addEventListener('keydown', handleKeyDown);
+    } else {
+      document.body.style.overflow = '';
+    }
+
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen]);
+
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'py-3.5 bg-[#050814]/85 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_30px_-6px_rgba(0,0,0,0.6)]'
-          : 'py-5 bg-transparent'
-      }`}
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          
-          {/* Brand Monogram & Name */}
-          <a
-            href="#hero"
-            className="group flex items-center gap-3 select-none"
-            aria-label="Muhammed Shahid P Homepage"
-          >
-            <div className="w-8 h-8 rounded-lg bg-linear-to-br from-purple-600 via-indigo-600 to-cyan-500 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-md shadow-purple-500/20">
-              <div className="w-full h-full bg-[#070b1e] rounded-md flex items-center justify-center font-serif italic text-base text-white">
-                SP
+    <>
+      <header
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
+          scrolled
+            ? 'py-3 bg-[#111214]/90 backdrop-blur-md border-b border-[#292A30] shadow-sm'
+            : 'py-5 bg-transparent'
+        }`}
+      >
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between">
+            
+            {/* Brand Identity */}
+            <a
+              href="#hero"
+              className="group flex items-center gap-3 select-none"
+              aria-label="Muhammed Shahid P Homepage"
+            >
+              <div className="w-8 h-8 rounded-lg bg-[#191A1F] border border-[#292A30] group-hover:border-[#A72BC2] flex items-center justify-center transition-colors">
+                <span className="font-mono text-xs font-bold text-[#A72BC2]">SP</span>
               </div>
+              <div className="flex flex-col">
+                <span className="text-sm font-semibold tracking-wide text-[#F5F5F5] group-hover:text-white transition-colors">
+                  MUHAMMED SHAHID P
+                </span>
+                <span className="text-[10px] font-mono text-[#A1A1AA] flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                  Full-Stack Developer
+                </span>
+              </div>
+            </a>
+
+            {/* Desktop Navigation Links (Visible on Laptop and Desktop: >= 1024px) */}
+            <nav className="hidden lg:flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#18191D] border border-[#292A30]">
+              {navLinks.map((link) => {
+                const isActive = activeSection === link.href.replace('#', '');
+                return (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
+                      isActive
+                        ? 'bg-[#A72BC2] text-white font-semibold'
+                        : 'text-[#A1A1AA] hover:text-[#F5F5F5] hover:bg-white/5'
+                    }`}
+                  >
+                    {link.name}
+                  </a>
+                );
+              })}
+            </nav>
+
+            {/* Desktop Contact CTA (Visible on Laptop and Desktop: >= 1024px) */}
+            <div className="hidden lg:flex items-center gap-2.5">
+              <a
+                href="#contact"
+                className="px-3.5 py-1.5 rounded-lg text-xs font-medium text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors"
+              >
+                Contact Me
+              </a>
             </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-lg tracking-tight text-white group-hover:text-purple-300 transition-colors leading-none">
-                SHAHID<span className="text-cyan-400">.</span>
-              </span>
-              <span className="hidden sm:inline-block text-[10px] font-mono text-emerald-400 mt-0.5">
-                ● Available for work
-              </span>
-            </div>
-          </a>
 
-          {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center gap-1 px-3 py-1.5 rounded-full dev-card border border-white/10 shadow-inner">
-            {navLinks.map((link) => {
-              const isActive = activeSection === link.href.replace('#', '');
-              return (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  className={`px-3.5 py-1 rounded-full text-xs font-mono transition-all duration-200 ${
-                    isActive
-                      ? 'bg-purple-600 text-white font-medium shadow-md shadow-purple-500/25'
-                      : 'text-slate-300 hover:text-white hover:bg-white/5'
-                  }`}
-                >
-                  {link.name}
-                </a>
-              );
-            })}
-          </nav>
-
-          {/* Desktop Actions */}
-          <div className="hidden lg:flex items-center gap-3">
-            <a
-              href="/My_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-mono text-slate-300 hover:text-white dev-card border border-white/10 hover:border-purple-500/30 transition-all shadow-sm"
-            >
-              <svg className="w-3.5 h-3.5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              <span>Download CV</span>
-            </a>
-            <a
-              href="#contact"
-              className="px-4 py-1.5 rounded-xl text-xs font-mono font-semibold text-white bg-linear-to-r from-purple-600 to-indigo-600 hover:opacity-95 transition-all shadow-md shadow-purple-500/20"
-            >
-              Let's Talk
-            </a>
-          </div>
-
-          {/* Mobile Hamburger Button */}
-          <div className="flex items-center gap-2 lg:hidden">
-            <a
-              href="/My_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg dev-card text-purple-300"
-              aria-label="Download CV"
-            >
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </a>
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg dev-card text-slate-200 focus:outline-none transition-colors"
-              aria-label="Toggle navigation menu"
-            >
-              {!isOpen ? (
+            {/* Mobile & Tablet Hamburger Toggle (Visible on screens < 1024px) */}
+            <div className="flex items-center gap-2 lg:hidden">
+              <button
+                onClick={() => setIsOpen(true)}
+                className="p-2 rounded-lg bg-[#18191D] border border-[#292A30] text-[#F5F5F5] hover:border-[#A72BC2]/50 transition-colors focus:outline-none cursor-pointer"
+                aria-label="Open navigation menu"
+              >
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
-              ) : (
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-              )}
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </header>
+
+      {/* Backdrop Overlay for Mobile & Tablet Drawer */}
+      <div
+        className={`fixed inset-0 bg-black/60 backdrop-blur-sm z-50 transition-opacity duration-300 lg:hidden ${
+          isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+        }`}
+        onClick={() => setIsOpen(false)}
+        aria-hidden="true"
+      />
+
+      {/* Right-Side Slide-Over Menu for Mobile & Tablet screens */}
+      <aside
+        className={`fixed top-0 right-0 bottom-0 w-[280px] sm:w-[320px] bg-[#18191D] border-l border-[#292A30] z-50 p-6 flex flex-col justify-between shadow-2xl transform transition-transform duration-300 ease-in-out lg:hidden ${
+          isOpen ? 'translate-x-0' : 'translate-x-full'
+        }`}
+        aria-label="Mobile and tablet navigation drawer"
+      >
+        <div>
+          {/* Drawer Header */}
+          <div className="flex items-center justify-between pb-4 mb-6 border-b border-[#292A30]">
+            <div className="flex items-center gap-2.5">
+              <div className="w-7 h-7 rounded-md bg-[#191A1F] border border-[#292A30] flex items-center justify-center">
+                <span className="font-mono text-xs font-bold text-[#A72BC2]">SP</span>
+              </div>
+              <span className="text-xs font-mono uppercase tracking-wider text-[#F5F5F5] font-semibold">
+                Menu
+              </span>
+            </div>
+
+            {/* Close Button */}
+            <button
+              onClick={() => setIsOpen(false)}
+              className="p-1.5 rounded-lg bg-[#191A1F] border border-[#292A30] text-[#A1A1AA] hover:text-[#F5F5F5] hover:border-[#A72BC2]/40 transition-colors cursor-pointer"
+              aria-label="Close navigation menu"
+            >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
             </button>
           </div>
 
-        </div>
-      </div>
-
-      {/* Mobile Drawer */}
-      {isOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-15 bg-[#070b1e]/98 backdrop-blur-2xl border-b border-white/10 px-6 py-6 shadow-2xl animate-in fade-in slide-in-from-top-3">
-          <div className="flex flex-col space-y-2">
+          {/* Navigation Links List */}
+          <nav className="flex flex-col space-y-1.5">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.replace('#', '');
               return (
@@ -170,41 +199,37 @@ const Navbar = () => {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className={`px-4 py-2.5 rounded-xl text-sm font-mono transition-all ${
+                  className={`flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-purple-600 text-white font-semibold shadow-md'
-                      : 'text-slate-300 hover:text-white hover:bg-white/5'
+                      ? 'bg-[#A72BC2] text-white font-semibold'
+                      : 'text-[#A1A1AA] hover:text-[#F5F5F5] hover:bg-[#191A1F]'
                   }`}
                 >
-                  {link.name}
+                  <span>{link.name}</span>
+                  <span className={`text-[11px] font-mono ${isActive ? 'text-white/80' : 'text-[#A1A1AA]/50'}`}>
+                    {link.num}
+                  </span>
                 </a>
               );
             })}
-            <div className="pt-4 border-t border-white/10 flex flex-col gap-2.5">
-              <a
-                href="/My_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsOpen(false)}
-                className="flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-mono font-medium text-slate-200 dev-card"
-              >
-                <svg className="w-4 h-4 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                </svg>
-                Download Resume (CV)
-              </a>
-              <a
-                href="#contact"
-                onClick={() => setIsOpen(false)}
-                className="py-2.5 rounded-xl text-center text-xs font-mono font-semibold text-white bg-linear-to-r from-purple-600 to-indigo-600"
-              >
-                Let's Connect
-              </a>
-            </div>
-          </div>
+          </nav>
         </div>
-      )}
-    </header>
+
+        {/* Drawer Footer Actions */}
+        <div className="pt-6 border-t border-[#292A30] space-y-3">
+          <a
+            href="#contact"
+            onClick={() => setIsOpen(false)}
+            className="w-full py-2.5 rounded-lg text-center text-xs font-semibold text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors block shadow-sm"
+          >
+            Contact Me
+          </a>
+          <p className="text-[10px] text-center text-[#A1A1AA] font-mono">
+            Muhammed Shahid P · Full-Stack Developer
+          </p>
+        </div>
+      </aside>
+    </>
   );
 };
 

@@ -1,6 +1,17 @@
-const sendEmail = async ({ to, subject, html, senderName }) => {
+const sendEmail = async ({ to, subject, html, text, senderName }) => {
   const apiKey = process.env.BREVO_API_KEY;
   const senderEmail = process.env.EMAIL_USER;
+
+  const emailPayload = {
+    sender: { name: senderName || 'Muhammed Shahid P', email: senderEmail },
+    to: [{ email: to }],
+    subject: subject,
+    htmlContent: html,
+  };
+
+  if (text) {
+    emailPayload.textContent = text;
+  }
 
   const response = await fetch('https://api.brevo.com/v3/smtp/email', {
     method: 'POST',
@@ -9,12 +20,7 @@ const sendEmail = async ({ to, subject, html, senderName }) => {
       'api-key': apiKey,
       'content-type': 'application/json',
     },
-    body: JSON.stringify({
-      sender: { name: senderName || 'Muhammed Shahid P', email: senderEmail },
-      to: [{ email: to }],
-      subject: subject,
-      htmlContent: html,
-    }),
+    body: JSON.stringify(emailPayload),
   });
 
   const data = await response.json();

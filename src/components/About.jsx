@@ -1,173 +1,108 @@
 import React from 'react';
 
 const About = () => {
-  const highlights = [
-    {
-      label: 'Internship Training',
-      value: '5 Months',
-      sub: 'Aspirasys, Chennai',
-    },
-    {
-      label: 'Verified Projects',
-      value: '8+',
-      sub: 'Frontend & Full-Stack',
-    },
-    {
-      label: 'Core Disciplines',
-      value: 'React & Full-Stack',
-      sub: 'Tailwind, Node, Python',
-    },
-  ];
-
   return (
-    <section id="about" className="py-16 sm:py-20 relative bg-[#070b1e]/60 border-t border-b border-white/10 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section id="about" className="py-16 sm:py-20 bg-[#18191D] border-t border-b border-[#292A30]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Section Header */}
-        <div className="flex flex-col items-start mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full dev-card text-xs font-mono text-cyan-400 border border-white/10 mb-2 shadow-sm">
+        {/* Section Heading */}
+        <div className="mb-10 sm:mb-12">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#191A1F] border border-[#292A30] text-xs font-mono text-[#A72BC2] mb-3">
             <span>01</span>
-            <span className="w-1 h-1 rounded-full bg-purple-400" />
+            <span className="w-1 h-1 rounded-full bg-[#A72BC2]" />
             <span>ABOUT ME</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-white leading-tight max-w-3xl">
-            Curiosity Guided by Craft,{' '}
-            <span className="italic bg-linear-to-r from-purple-400 via-indigo-300 to-cyan-400 bg-clip-text text-transparent">Grounded</span> in Practical Engineering.
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#F5F5F5] leading-tight">
+            About Me
           </h2>
         </div>
 
-        {/* Asymmetrical Editorial Composition */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        {/* 2-Column Clean Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
-          {/* Left Column: Portrait with compact dark framing (4 cols) */}
-          <div className="lg:col-span-4 flex flex-col gap-4 items-center lg:items-start">
-            <div className="relative group max-w-65 sm:max-w-70 w-full mx-auto lg:mx-0">
-              {/* Clean border frame */}
-              <div className="rounded-2xl overflow-hidden dev-card border border-white/10 p-2 shadow-xl">
-                <div className="relative aspect-4/4.5 w-full rounded-xl overflow-hidden bg-[#090d24]">
-                  <img
-                    src="/shahidimg.jpg"
-                    alt="Muhammed Shahid P"
-                    className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
-                  />
-                  {/* Subtle dark gradient overlay */}
-                  <div className="absolute inset-0 bg-linear-to-t from-[#050814]/80 via-transparent to-transparent pointer-events-none" />
-
-                  {/* Clean identity caption at base */}
-                  <div className="absolute bottom-2.5 left-2.5 right-2.5 p-2 rounded-lg dev-card border border-white/15 flex items-center justify-between">
-                    <div>
-                      <p className="font-sans text-xs font-bold text-white">Muhammed Shahid P</p>
-                      <p className="text-[10px] text-slate-400 font-mono">Web Developer</p>
-                    </div>
-                    <span className="text-[9px] font-mono text-purple-300 px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/20">
-                      Kerala, India
-                    </span>
-                  </div>
-                </div>
+          {/* Left Column: Portrait */}
+          <div className="lg:col-span-4 flex justify-center lg:justify-start">
+            <div className="w-full max-w-42.5 sm:max-w-52.5 lg:max-w-70 rounded-xl bg-[#191A1F] border border-[#292A30] p-2.5 sm:p-3">
+              <div className="aspect-4/5 rounded-lg overflow-hidden bg-[#111214] mb-2.5 sm:mb-3">
+                <img
+                  src="/shahidimg.jpg"
+                  alt="Muhammed Shahid P"
+                  className="w-full h-full object-cover object-top"
+                  loading="lazy"
+                />
               </div>
-            </div>
-
-            {/* Quick Metrics Bar */}
-            <div className="grid grid-cols-3 gap-2 w-full max-w-65 sm:max-w-70">
-              {highlights.map((h, i) => (
-                <div
-                  key={i}
-                  className="p-2.5 rounded-xl dev-card border border-white/10 flex flex-col justify-between shadow-sm text-center"
-                >
-                  <span className="font-serif italic text-base sm:text-lg text-purple-400 block font-bold">
-                    {h.value}
-                  </span>
-                  <div>
-                    <span className="text-[10px] font-medium text-white block line-clamp-1">
-                      {h.label}
-                    </span>
-                    <span className="text-[8px] font-mono text-slate-400 block line-clamp-1">
-                      {h.sub}
-                    </span>
-                  </div>
-                </div>
-              ))}
+              <div className="text-center">
+                <p className="text-xs sm:text-sm font-semibold text-[#F5F5F5]">Muhammed Shahid P</p>
+                <p className="text-[11px] sm:text-xs text-[#A1A1AA] font-mono mt-0.5">BCA Student & Full-Stack Developer</p>
+              </div>
             </div>
           </div>
 
-          {/* Right Column: Narrative & Principles (8 cols) */}
+          {/* Right Column: Simple English Content */}
           <div className="lg:col-span-8 flex flex-col justify-center">
-            <div className="space-y-5 text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
-              <p className="text-lg sm:text-xl font-serif text-white leading-snug">
-                I'm <strong className="text-purple-300 font-semibold">Muhammed Shahid P</strong>, a web developer interested in creating modern and full-stack web applications.
+            <div className="space-y-4 text-sm sm:text-base text-[#A1A1AA] leading-relaxed">
+              <p className="text-[#F5F5F5] font-medium text-base sm:text-lg">
+                I'm Muhammed Shahid P, a BCA student and full-stack developer.
               </p>
               
               <p>
-                I have hands-on experience with <span className="text-white font-semibold">HTML, CSS, JavaScript, React and Tailwind CSS</span>, and have expanded my knowledge through full-stack development projects including backend RESTful API architecture, database operations, and continuous deployment workflows.
+                I enjoy creating websites and web applications. I have experience using HTML, CSS, JavaScript, React and Tailwind CSS.
               </p>
-
-              {/* Verified Editorial Quote Box */}
-              <div className="p-5 sm:p-6 rounded-2xl dev-card border-l-4 border-l-purple-500 border-white/10 my-4 shadow-sm">
-                <p className="text-xs sm:text-sm text-slate-200 italic font-serif leading-relaxed">
-                  "Completed a one-month internship at Aspirasys focused on web development, AI tools and deployment, followed by a four-month internship focused on full-stack development and software engineering."
-                </p>
-                <div className="flex items-center gap-2 mt-3 text-xs font-mono text-purple-400">
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-                  <span>Internship Experience Verified at Aspirasys, Chennai</span>
-                </div>
-              </div>
 
               <p>
-                I continue to develop practical projects to improve my development skills and learn modern technologies. My focus is on writing clean, efficient code, creating intuitive interfaces, and building resilient web applications that provide real utility.
+                I also completed web development internships at Aspirasys, where I learned more about frontend development, full-stack development, AI tools and deployment.
+              </p>
+
+              <p>
+                I continue to improve my skills by building practical projects and learning new technologies. I focus on making websites that are easy to navigate, fast to load, and work smoothly across all screen sizes.
               </p>
             </div>
 
-            {/* Feature Blocks */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8 pt-6 border-t border-white/10">
-              <div className="p-4 rounded-xl dev-card border border-white/10 shadow-sm">
-                <span className="text-[11px] font-mono text-cyan-400 uppercase tracking-wider block mb-1">
-                  Design Architecture
-                </span>
-                <h4 className="font-sans text-base font-bold text-white mb-1">Responsive Interfaces</h4>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  Precision layout structuring with modern CSS principles and fluid mobile typography.
-                </p>
+            {/* Simple Key Details Strip */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-8 pt-6 border-t border-[#292A30]">
+              <div className="p-3.5 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                <span className="text-xs font-mono text-[#A72BC2] block mb-1">Education</span>
+                <p className="text-sm font-semibold text-[#F5F5F5]">BCA (2024–2027)</p>
+                <p className="text-xs text-[#A1A1AA]">Merit Arts & Science College</p>
               </div>
 
-              <div className="p-4 rounded-xl dev-card border border-white/10 shadow-sm">
-                <span className="text-[11px] font-mono text-purple-400 uppercase tracking-wider block mb-1">
-                  Engineering Stack
-                </span>
-                <h4 className="font-sans text-base font-bold text-white mb-1">Full-Stack Capability</h4>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  RESTful services in Node.js & Python integrated with MongoDB, Firebase, and cloud hosting.
-                </p>
+              <div className="p-3.5 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                <span className="text-xs font-mono text-[#A72BC2] block mb-1">Internship</span>
+                <p className="text-sm font-semibold text-[#F5F5F5]">5 Months Total</p>
+                <p className="text-xs text-[#A1A1AA]">Aspirasys, Chennai</p>
+              </div>
+
+              <div className="p-3.5 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                <span className="text-xs font-mono text-[#A72BC2] block mb-1">Focus</span>
+                <p className="text-sm font-semibold text-[#F5F5F5]">Frontend & Full-Stack</p>
+                <p className="text-xs text-[#A1A1AA]">React, Node.js, Web Apps</p>
               </div>
             </div>
 
-            {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-3.5 mt-8">
+            {/* Action Buttons */}
+            <div className="flex flex-wrap items-center gap-3 mt-8">
+              <a
+                href="#projects"
+                className="px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors"
+              >
+                View My Projects
+              </a>
               <a
                 href="/My_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-mono font-medium text-white bg-linear-to-r from-purple-600 to-indigo-600 hover:opacity-95 transition-all shadow-md shadow-purple-500/20"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-[#A1A1AA] hover:text-[#F5F5F5] bg-[#191A1F] border border-[#292A30] hover:border-[#A72BC2]/40 transition-colors"
               >
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                <svg className="w-3.5 h-3.5 text-[#A72BC2]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
-                <span>View Complete Resume</span>
-              </a>
-              <a
-                href="#skills"
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-mono text-slate-200 dev-card border border-white/10 hover:border-purple-500/40 transition-colors"
-              >
-                <span>Explore Technical Skills</span>
-                <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
-                </svg>
+                <span>Download CV</span>
               </a>
             </div>
 
           </div>
 
         </div>
-
       </div>
     </section>
   );

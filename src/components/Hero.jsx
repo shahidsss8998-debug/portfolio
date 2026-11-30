@@ -1,5 +1,4 @@
 import React from 'react';
-import Hero3DScene from './Hero3DScene';
 
 const Hero = () => {
   const socialLinks = [
@@ -56,146 +55,141 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-[92vh] flex items-center justify-center pt-24 sm:pt-28 pb-16 px-4 sm:px-6 lg:px-8 dev-grid-subtle dev-ambient-glow overflow-hidden"
+      className="relative min-h-[75vh] sm:min-h-[80vh] flex items-center justify-start pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-[#111214]"
     >
-      <div className="max-w-7xl mx-auto w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="max-w-6xl mx-auto w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
-          {/* Left Column: Developer Headline & Identity */}
-          <div className="lg:col-span-7 flex flex-col justify-center text-left z-10">
+          {/* Main Hero Column: Left-aligned and responsive */}
+          <div className="w-full lg:col-span-8 flex flex-col items-start text-left">
             
-            {/* Developer Status Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full dev-card w-fit mb-6 shadow-sm border border-white/10">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              <span className="text-[11px] font-mono text-slate-300 tracking-wide">
-                Web Developer · Full-Stack Development Enthusiast
+            {/* Status & Role Pill */}
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#18191D] border border-[#292A30] mb-6">
+              <span className="w-2 h-2 rounded-full bg-emerald-400" />
+              <span className="text-xs font-mono text-[#A1A1AA]">
+                Available for Projects · Full-Stack Developer
               </span>
             </div>
 
-            {/* Prominent Name in Instrument Serif */}
-            <div className="mb-4">
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 font-semibold block mb-1">
-                Portfolio of
-              </span>
-              <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl xl:text-8xl text-white leading-[0.98] tracking-tight">
-                Muhammed <br />
-                <span className="italic font-normal bg-linear-to-r from-purple-400 via-indigo-300 to-cyan-400 bg-clip-text text-transparent">
-                  Shahid P.
-                </span>
-              </h1>
-            </div>
-
-            {/* Expressive Headline */}
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-slate-200 mb-6 leading-snug">
-              Building Digital <span className="italic text-purple-400">Experiences</span> Beyond the Ordinary.
-            </h2>
-
-            {/* Accurate Professional Narrative */}
-            <p className="text-sm sm:text-base text-slate-400 mb-8 max-w-xl leading-relaxed font-sans">
-              I'm a passionate web developer focused on creating modern, responsive and user-friendly web experiences, with hands-on experience in frontend and full-stack development.
+            {/* Name & Role Subheading */}
+            <p className="text-xs sm:text-sm font-mono uppercase tracking-wider text-[#A72BC2] font-semibold mb-3">
+              Muhammed Shahid P
             </p>
 
-            {/* Author Portrait Pill */}
-            <div className="flex items-center gap-3.5 p-2 pr-4 rounded-2xl dev-card border border-white/10 w-fit mb-8 shadow-sm">
-              <div className="relative w-11 h-11 rounded-xl overflow-hidden border border-purple-500/30 shrink-0">
-                <img
-                  src="/shahidimg.jpg"
-                  alt="Muhammed Shahid P"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div>
-                <p className="text-xs font-serif font-bold text-white">Muhammed Shahid P</p>
-                <p className="text-[10px] text-slate-400 font-mono">React · Full-Stack · Kerala, India</p>
-              </div>
-            </div>
+            {/* Main Hero Headline */}
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-[#F5F5F5] leading-[1.15] tracking-tight mb-6">
+              Building Modern and{' '}
+              <span className="text-[#A72BC2]">User-Friendly</span> Web Experiences.
+            </h1>
 
-            {/* Primary Action Buttons */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mb-8">
+            {/* Simple English Introduction */}
+            <p className="text-base sm:text-lg text-[#A1A1AA] mb-8 leading-relaxed max-w-2xl">
+              I'm a full-stack developer who enjoys building clean, modern websites and web applications. I work with HTML, CSS, JavaScript, React and backend technologies, and I focus on creating fast, responsive and reliable digital experiences.
+            </p>
+
+            {/* Action Buttons */}
+            <div className="flex flex-wrap items-center gap-3.5 mb-10">
               <a
                 href="#projects"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-mono font-medium text-xs text-white bg-linear-to-r from-purple-600 to-indigo-600 hover:opacity-95 transition-all duration-300 shadow-md shadow-purple-500/20 hover:scale-[1.01]"
+                className="px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors"
               >
-                <span>Explore My Work</span>
-                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
+                Explore Projects
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-mono font-medium text-xs text-slate-200 dev-card border border-white/10 hover:border-purple-500/40 transition-all duration-300 shadow-sm"
+                className="px-5 py-2.5 rounded-lg text-xs sm:text-sm font-medium text-[#F5F5F5] bg-[#191A1F] border border-[#292A30] hover:border-[#A72BC2]/50 hover:text-white transition-colors"
               >
-                <span>Let's Connect</span>
-                <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
+                Contact Me
+              </a>
+              <a
+                href="/My_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium text-[#A1A1AA] hover:text-[#F5F5F5] bg-[#18191D] border border-[#292A30] hover:border-[#A72BC2]/40 transition-colors"
+              >
+                <svg className="w-3.5 h-3.5 text-[#A72BC2]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>Download CV</span>
               </a>
             </div>
 
             {/* Social Links Row */}
-            <div className="flex items-center gap-2.5">
-              <span className="text-[11px] font-mono text-slate-500 mr-1 hidden sm:inline">Connect:</span>
-              {socialLinks.map((s) => (
-                <a
-                  key={s.name}
-                  href={s.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-xl dev-card border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-purple-500/40 transition-all"
-                  aria-label={s.name}
-                  title={s.name}
-                >
-                  {s.icon}
-                </a>
-              ))}
+            <div className="flex items-center gap-3.5 pt-6 border-t border-[#292A30] w-full max-w-md">
+              <span className="text-xs font-mono text-[#A1A1AA]">Connect:</span>
+              <div className="flex items-center gap-2">
+                {socialLinks.map((s) => (
+                  <a
+                    key={s.name}
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.name}
+                    title={s.name}
+                    className="p-2 rounded-lg bg-[#191A1F] border border-[#292A30] text-[#A1A1AA] hover:text-[#F5F5F5] hover:border-[#A72BC2]/50 transition-colors"
+                  >
+                    {s.icon}
+                  </a>
+                ))}
+              </div>
             </div>
 
           </div>
 
-          {/* Right Column: 3D Scene Showcase */}
-          <div className="lg:col-span-5 relative flex items-center justify-center">
-            <div className="w-full relative">
-              <Hero3DScene />
-
-              {/* Developer Stat Card 1 */}
-              <div className="hidden sm:flex absolute -top-1 right-2 items-center gap-3 p-3 rounded-2xl dev-card border border-white/10 shadow-xl">
-                <span className="font-serif italic text-2xl text-purple-400 font-bold">
-                  8+
+          {/* Desktop-Only Developer Overview Panel (Hidden on Mobile & Tablet) */}
+          <div className="hidden lg:flex lg:col-span-4 justify-end">
+            <div className="w-full max-w-xs rounded-xl bg-[#18191D] border border-[#292A30] p-5">
+              
+              {/* Panel Header */}
+              <div className="flex items-center justify-between pb-3.5 mb-4 border-b border-[#292A30]">
+                <span className="text-xs font-mono uppercase tracking-wider text-[#F5F5F5] font-semibold">
+                  Overview
                 </span>
-                <div>
-                  <p className="text-xs font-semibold text-white leading-tight">Deployed Projects</p>
-                  <p className="text-[10px] text-slate-400 font-mono">React · PWA · Full-Stack</p>
+                <span className="w-2 h-2 rounded-full bg-[#A72BC2]" />
+              </div>
+
+              {/* Overview Details List */}
+              <div className="space-y-4">
+                {/* Metric 1 */}
+                <div className="p-3 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                  <p className="text-[11px] font-mono text-[#A1A1AA] uppercase tracking-wide mb-1">
+                    Projects Built
+                  </p>
+                  <p className="text-2xl font-bold text-[#F5F5F5]">
+                    08
+                  </p>
+                </div>
+
+                {/* Metric 2 */}
+                <div className="p-3 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                  <p className="text-[11px] font-mono text-[#A1A1AA] uppercase tracking-wide mb-1">
+                    Internship Experience
+                  </p>
+                  <p className="text-lg font-bold text-[#F5F5F5]">
+                    05 Months
+                  </p>
+                </div>
+
+                {/* Metric 3 */}
+                <div className="p-3 rounded-lg bg-[#191A1F] border border-[#292A30]">
+                  <p className="text-[11px] font-mono text-[#A1A1AA] uppercase tracking-wide mb-1">
+                    Education
+                  </p>
+                  <p className="text-sm font-semibold text-[#F5F5F5]">
+                    BCA (2024–2027)
+                  </p>
                 </div>
               </div>
 
-              {/* Developer Stat Card 2 */}
-              <div className="hidden sm:flex absolute -bottom-1 left-2 items-center gap-3 p-3 rounded-2xl dev-card border border-white/10 shadow-xl">
-                <span className="font-serif italic text-2xl text-cyan-400 font-bold">
-                  5M
-                </span>
-                <div>
-                  <p className="text-xs font-semibold text-white leading-tight">Internship Training</p>
-                  <p className="text-[10px] text-slate-400 font-mono">Aspirasys, Chennai</p>
-                </div>
+              {/* Panel Status Footer */}
+              <div className="mt-4 pt-3.5 border-t border-[#292A30] flex items-center justify-between text-[11px] font-mono text-[#A1A1AA]">
+                <span>Status</span>
+                <span className="text-emerald-400 font-medium">Available</span>
               </div>
+
             </div>
           </div>
 
-        </div>
-
-        {/* Scroll Indicator */}
-        <div className="mt-12 flex justify-center">
-          <a
-            href="#about"
-            className="group flex flex-col items-center gap-1.5 text-slate-500 hover:text-purple-400 transition-colors"
-            aria-label="Scroll to About section"
-          >
-            <span className="text-[10px] font-mono tracking-widest uppercase">Scroll Down</span>
-            <div className="w-4 h-7 rounded-full border border-slate-700 flex items-start justify-center p-1">
-              <div className="w-1 h-1.5 rounded-full bg-purple-400 animate-bounce" />
-            </div>
-          </a>
         </div>
       </div>
     </section>

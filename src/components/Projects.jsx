@@ -11,18 +11,17 @@ const Projects = () => {
       id: 1,
       title: 'HEM Clothing',
       category: 'Full Stack',
-      shortDescription: 'A modern, responsive clothing website designed to showcase fashion collections with an elegant shopping experience and WhatsApp-based ordering.',
-      fullDescription: 'HEM Clothing is a modern clothing storefront developed to showcase men\'s fashion collections through an attractive and user-friendly interface. The website features organized product displays, responsive layouts and smooth navigation, allowing customers to explore clothing products and connect directly through WhatsApp for orders and enquiries with an admin control via admin\'s portal.',
-      tags: ['React', 'Node.js', 'Express.js', 'MongoDB'],
+      shortDescription: 'A responsive clothing website where customers can explore fashion products and contact the business through WhatsApp for orders and enquiries.',
+      fullDescription: 'A responsive clothing website where customers can explore fashion products and contact the business through WhatsApp for orders and enquiries. Features clean product catalog layouts, fast navigation, and mobile-friendly design.',
+      tags: ['React.js', 'Tailwind CSS', 'JavaScript', 'WhatsApp Integration'],
       image: '/hem-clothing.png',
       liveLink: 'https://hem-clothing.netlify.app',
-      githubLink: 'https://github.com/shahidsss8998-debug/',
+      githubLink: 'https://github.com/shahidsss8998-debug/hem.clothing_',
       features: [
-        'Modern and attractive clothing storefront.',
-        'Responsive design for mobile, tablet and desktop.',
-        'Organized product display.',
-        'Easy product browsing and navigation.',
-        'WhatsApp-based ordering and customer enquiries.',
+        'Responsive clothing catalog for mobile and desktop screens',
+        'Direct WhatsApp integration for customer inquiries and orders',
+        'Clean product cards with pricing and category filters',
+        'Fast and user-friendly shopping experience',
       ],
       featured: true,
     },
@@ -30,18 +29,17 @@ const Projects = () => {
       id: 2,
       title: 'BreakTime',
       category: 'Full Stack',
-      shortDescription: 'Full-stack Progressive Web App (PWA) for real-time cafe ordering, dynamic admin management, and delivery tracking.',
-      fullDescription: 'BreakTime is an end-to-end full-stack Progressive Web Application designed for modern cafe ordering. It features dynamic admin menu and order management, real-time order status tracking, interactive delivery coordination, and automated multi-provider email notifications.',
+      shortDescription: 'A cafe ordering web application that allows customers to order food online in real time. Features menu browsing, order tracking, and an admin dashboard.',
+      fullDescription: 'A full-stack cafe ordering web application built as a Progressive Web App (PWA). Customers can explore the food menu, place orders in real time, and track their order status. Includes an admin panel for updating menus and managing active orders.',
       tags: ['React', 'Node.js', 'Firebase', 'PWA'],
       image: '/breaktime.png',
       liveLink: 'https://breaktime0.netlify.app',
       githubLink: 'https://github.com/shahidsss8998-debug/BreakTime.git',
       features: [
-        'Progressive Web App (PWA) installation & offline capability',
-        'Real-time customer ordering flow with Firebase synchronization',
-        'Dynamic admin dashboard for menu management and live order dispatch',
-        'Interactive delivery tracking with automated email notifications',
-        'Responsive mobile-first user experience designed for quick cafe transactions',
+        'Progressive Web App support for fast loading on mobile phones',
+        'Real-time order synchronization using Firebase',
+        'Admin dashboard to manage menu items and view orders',
+        'Delivery coordination and automated status updates',
       ],
       featured: true,
     },
@@ -49,18 +47,17 @@ const Projects = () => {
       id: 3,
       title: 'Spoonful Restaurant',
       category: 'Full Stack',
-      shortDescription: 'Full-stack restaurant ordering platform with menu browsing, backend APIs, and email-based order management.',
-      fullDescription: 'Designed and deployed a full-stack restaurant platform that allows customers to browse categorized culinary menus, customize food orders, and submit orders directly connected to a backend MongoDB database and automated email order routing.',
-      tags: ['JavaScript', 'React', 'Node.js', 'MongoDB'],
+      shortDescription: 'A restaurant website where customers can browse food menus, customize orders, and order food online with backend database and email notifications.',
+      fullDescription: 'A full-stack restaurant ordering web application. Customers can browse categorized food menus, customize their selections, and place orders directly. Connected to an Express and MongoDB backend with email order notifications.',
+      tags: ['React', 'Node.js', 'Express.js', 'MongoDB'],
       image: '/spoonful.png',
       liveLink: 'https://spoonful0.netlify.app',
       githubLink: 'https://github.com/shahidsss8998-debug/jsproject-frontend.git',
       features: [
-        'Full-stack architecture with React frontend and Express.js REST APIs',
-        'MongoDB database integration for storing and managing menu items',
-        'Automated backend email order notifications and status processing',
-        'Categorized culinary menus with dish descriptions and pricing',
-        'Seamless checkout flow designed for desktop and mobile clients',
+        'Categorized restaurant menus with item descriptions and prices',
+        'Full-stack architecture with React frontend and Express REST APIs',
+        'MongoDB database storing menu items and orders',
+        'Automated email notifications for placed orders',
       ],
       featured: true,
     },
@@ -68,18 +65,17 @@ const Projects = () => {
       id: 4,
       title: 'Vehicle Rental Booking Website',
       category: 'Full Stack',
-      shortDescription: 'Mobile-first vehicle rental booking platform with direct WhatsApp booking for tour travellers and cruisers.',
-      fullDescription: 'A modern, mobile-first vehicle booking website built for Rainbow Holidays. Showcases an inventory of buses, travellers, and luxury cruisers with real-time specification previews and instant WhatsApp booking integration.',
+      shortDescription: 'A mobile-friendly vehicle booking website built for Rainbow Holidays. Allows customers to browse rental buses and cars and book directly using WhatsApp.',
+      fullDescription: 'A mobile-friendly vehicle booking website built for Rainbow Holidays. It showcases a fleet of rental buses, travellers, and tourist cars. Customers can view vehicle details and send instant booking requests directly through WhatsApp.',
       tags: ['React', 'Tailwind CSS', 'MongoDB'],
       image: '/Rainbow.png',
       liveLink: 'https://rainbowholidays.netlify.app/',
       githubLink: 'https://github.com/shahidsss8998-debug/Rainbow-Holidays.git',
       features: [
-        'Direct WhatsApp-based booking action with pre-filled vehicle details',
-        'Showcase of fleet vehicles (buses, travellers, luxury cruisers)',
-        'Mobile-first responsive UI built with Tailwind CSS',
-        'MongoDB data integration for dynamic fleet availability',
-        'High-contrast visual design optimized for tourist booking workflows',
+        'Instant WhatsApp booking with pre-filled vehicle details',
+        'Vehicle fleet catalog with passenger capacities and specifications',
+        'Mobile-friendly responsive layout built with Tailwind CSS',
+        'MongoDB integration for vehicle information',
       ],
       featured: true,
     },
@@ -87,17 +83,17 @@ const Projects = () => {
       id: 5,
       title: 'Product Cart',
       category: 'Frontend',
-      shortDescription: 'React-based shopping cart application with dynamic state management and real-time cart calculations.',
-      fullDescription: 'A dynamic e-commerce shopping cart web application built with React and Tailwind CSS. Showcases modular state management, instant price calculations, item quantity controls, and responsive card layouts.',
+      shortDescription: 'An e-commerce shopping cart web application. Allows users to add items to cart, adjust quantities, calculate prices automatically, and view orders.',
+      fullDescription: 'A dynamic e-commerce shopping cart application built with React and Tailwind CSS. It allows users to add items to their cart, change quantities, automatically recalculate prices, and view a clean checkout summary.',
       tags: ['React', 'Tailwind CSS'],
       image: '/cart.png',
       liveLink: 'https://productcart-01.netlify.app/',
       githubLink: 'https://github.com/shahidsss8998-debug/Cart-Project.git',
       features: [
-        'Real-time shopping cart state management with React hooks',
-        'Dynamic item quantity adjustments and instant subtotal calculation',
-        'Modular e-commerce product grid with responsive Tailwind styling',
-        'Intuitive empty-state and active-cart UI transitions',
+        'Real-time cart state management using React hooks',
+        'Dynamic item quantity adjustments and instant total calculation',
+        'Responsive product grid with clear image cards',
+        'Simple and intuitive user experience',
       ],
       featured: false,
     },
@@ -105,35 +101,35 @@ const Projects = () => {
       id: 6,
       title: 'To-Do List',
       category: 'Frontend',
-      shortDescription: 'Clean and intuitive task-management application with persistent daily task tracking.',
-      fullDescription: 'A responsive task-management web application crafted to help users organize their daily goals with zero friction. Features instant task creation, completion toggles, deletion, and clean interactive feedback.',
+      shortDescription: 'A clean and simple task manager web application. Helps users organize daily tasks, mark tasks as completed, and stay productive.',
+      fullDescription: 'A clean and distraction-free task management web application. It helps users add daily tasks, check them off as finished, and delete unwanted items with immediate visual feedback.',
       tags: ['React', 'Tailwind CSS'],
       image: '/to-dolist2.png',
       liveLink: 'https://shahidtodo2.netlify.app/',
       githubLink: 'https://github.com/shahidsss8998-debug/To-Do-List-2.git',
       features: [
-        'Intuitive task addition, status toggling, and removal',
-        'Clean, distraction-free UI with smooth Tailwind transitions',
-        'Filterable task states for ongoing and completed tasks',
-        'Fully responsive interface tested across multiple viewports',
+        'Fast task creation, status toggling, and deletion',
+        'Simple, clean user interface with zero distractions',
+        'Filterable views for active and completed tasks',
+        'Tested and responsive on both mobile and desktop',
       ],
       featured: false,
     },
     {
       id: 7,
-      title: 'iBoot — Responsive Bootstrap Website',
+      title: 'iBoot Website',
       category: 'Practice Projects',
-      shortDescription: 'Responsive business website built using Bootstrap with modern UI components and fluid grid layout.',
-      fullDescription: 'A polished, responsive multi-section web layout built using the Bootstrap framework. Demonstrates fundamental layout structuring, modern UI components, responsive typography, and mobile-friendly grid patterns.',
+      shortDescription: 'A responsive business website built using Bootstrap. Features a mobile navigation menu, service cards, testimonials, and contact section.',
+      fullDescription: 'A responsive business website built with the Bootstrap framework. Demonstrates proper grid structuring, responsive navigation menus, feature cards, and clean typography across multiple screen sizes.',
       tags: ['HTML', 'Bootstrap'],
       image: '/iboot.png',
       liveLink: 'https://iboot.netlify.app/',
       githubLink: 'https://github.com/shahidsss8998-debug/Bootstrap.git',
       features: [
-        'Fluid grid structure based on modern Bootstrap component system',
-        'Fully responsive navigation bar with collapsing mobile menu',
-        'Service feature blocks, testimonial layouts, and call-to-actions',
-        'Cross-browser layout compatibility and CSS styling',
+        'Responsive grid layout using Bootstrap components',
+        'Collapsible mobile navigation bar',
+        'Service feature cards and customer feedback layout',
+        'Clean and readable design',
       ],
       featured: false,
     },
@@ -141,23 +137,23 @@ const Projects = () => {
       id: 8,
       title: 'Microsoft Website Clone',
       category: 'Practice Projects',
-      shortDescription: 'Pixel-accurate Microsoft homepage clone demonstrating responsive layout precision and custom CSS styling.',
-      fullDescription: 'A responsive Microsoft homepage replica created using vanilla HTML and CSS. Highlights rigorous layout structuring, styling precision, responsive navigation bars, and meticulous attention to corporate visual design.',
+      shortDescription: 'A responsive clone of the Microsoft homepage built with vanilla HTML and CSS. Accurately replicates the layout, navigation, and banners.',
+      fullDescription: 'A responsive replica of the Microsoft homepage built using pure HTML and CSS. It practices precise layout positioning, responsive media queries, hero banners, and corporate web styling without using external libraries.',
       tags: ['HTML', 'CSS'],
       image: '/firstprj.png',
       liveLink: 'https://madebyshahid.netlify.app/',
       githubLink: 'https://github.com/shahidsss8998-debug/CSS-projrct.git',
       features: [
-        'Pixel-accurate replication of Microsoft corporate homepage hierarchy',
-        'Custom CSS layout structuring without third-party frameworks',
-        'Responsive media queries accommodating mobile, tablet, and desktop',
-        'Precision positioning of promotional banners, products, and footer',
+        'Accurate replication of Microsoft homepage layout',
+        'Pure HTML5 and CSS3 styling without frameworks',
+        'Responsive layout for desktop, tablet, and mobile',
+        'Clean structure of navigation, product grids, and footer',
       ],
       featured: false,
     },
   ];
 
-  // Close modal on Escape key press
+  // Close modal on Escape key
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') setSelectedProject(null);
@@ -180,110 +176,97 @@ const Projects = () => {
       : projects.filter((p) => p.category === activeCategory);
 
   return (
-    <section id="projects" className="py-16 sm:py-20 relative overflow-hidden bg-[#070b1e]/60">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section id="projects" className="py-16 sm:py-20 bg-[#111214]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Section Header */}
+        {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-10 gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full dev-card text-xs font-mono text-cyan-400 border border-white/10 mb-2 shadow-sm">
-              <span>03</span>
-              <span className="w-1 h-1 rounded-full bg-purple-400" />
-              <span>SELECTED WORKS</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#18191D] border border-[#292A30] text-xs font-mono text-[#A72BC2] mb-3">
+              <span>02</span>
+              <span className="w-1 h-1 rounded-full bg-[#A72BC2]" />
+              <span>MY PROJECTS</span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-5xl text-white leading-tight">
-              Featured{' '}
-              <span className="italic bg-linear-to-r from-purple-400 via-indigo-300 to-cyan-400 bg-clip-text text-transparent">Projects.</span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#F5F5F5] leading-tight mb-2">
+              My Projects
             </h2>
+            <p className="text-sm text-[#A1A1AA] max-w-xl">
+              Web applications and websites I have built using modern frontend and full-stack technologies.
+            </p>
           </div>
-          <p className="text-xs sm:text-sm text-slate-400 max-w-md leading-relaxed font-sans">
-            Seven deployed web applications verified from production records, including full-stack PWAs, restaurant ordering portals, and responsive UI systems.
-          </p>
-        </div>
 
-        {/* Category Filters */}
-        <div className="flex flex-wrap items-center gap-2 mb-6 sm:mb-8 pb-1">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setActiveCategory(cat)}
-              className={`px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-mono transition-all duration-200 cursor-pointer ${activeCategory === cat
-                  ? 'bg-linear-to-r from-purple-600 to-indigo-600 text-white font-semibold shadow-md shadow-purple-500/20'
-                  : 'dev-card text-slate-400 hover:text-white border border-white/10'
+          {/* Category Filter Buttons */}
+          <div className="flex flex-wrap items-center gap-2">
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                onClick={() => setActiveCategory(cat)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+                  activeCategory === cat
+                    ? 'bg-[#A72BC2] text-white font-semibold'
+                    : 'bg-[#18191D] text-[#A1A1AA] hover:text-[#F5F5F5] border border-[#292A30]'
                 }`}
-            >
-              {cat}
-              <span className="ml-1.5 text-[10px] opacity-70">
-                ({cat === 'All' ? projects.length : projects.filter((p) => p.category === cat).length})
-              </span>
-            </button>
-          ))}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
         </div>
 
-        {/* Compact Projects Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+        {/* Projects Grid (3 cols on desktop) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredProjects.map((project) => (
             <div
               key={project.id}
-              className="group relative rounded-xl dev-card-interactive border border-white/10 overflow-hidden flex flex-col justify-between transition-all hover:scale-[1.015]"
+              className="rounded-xl bg-[#18191D] border border-[#292A30] hover:border-[#A72BC2]/50 overflow-hidden flex flex-col justify-between transition-colors"
             >
-              {/* Image Preview Container */}
-              <div className="relative aspect-16/10 w-full overflow-hidden bg-[#090d24]">
+              {/* Project Screenshot */}
+              <div className="relative aspect-16/10 w-full overflow-hidden bg-[#111214]">
                 <img
                   src={project.image}
                   alt={project.title}
                   loading="lazy"
-                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover object-top"
                 />
 
-                {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-linear-to-t from-[#070b1e] via-[#070b1e]/40 to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-300" />
-
-                {/* Top Badges */}
-                <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between pointer-events-none">
-                  <span className="px-2 py-0.5 rounded-md dev-card text-[9px] font-mono font-semibold uppercase tracking-wider text-cyan-300 border border-white/10">
+                {/* Category Badge */}
+                <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                  <span className="px-2 py-0.5 rounded bg-[#111214]/90 border border-[#292A30] text-[10px] font-mono text-[#F5F5F5]">
                     {project.category}
                   </span>
                   {project.featured && (
-                    <span className="px-2 py-0.5 rounded-md bg-purple-600/90 text-[9px] font-mono font-bold text-white shadow-sm">
-                      ★ Featured
+                    <span className="px-2 py-0.5 rounded bg-[#A72BC2] text-[10px] font-mono font-medium text-white">
+                      Featured
                     </span>
                   )}
                 </div>
-
-                {/* Hover Quick View Trigger */}
-                <button
-                  onClick={() => setSelectedProject(project)}
-                  className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-[2px] cursor-pointer"
-                  aria-label={`View details for ${project.title}`}
-                >
-                  <span className="px-3 py-1.5 rounded-lg bg-purple-600 text-white text-[11px] font-mono font-semibold shadow-md shadow-purple-500/30 flex items-center gap-1.5 transform translate-y-1 group-hover:translate-y-0 transition-transform">
-                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                    </svg>
-                    Explore Details
-                  </span>
-                </button>
               </div>
 
               {/* Card Body */}
-              <div className="p-3.5 sm:p-4 flex-1 flex flex-col justify-between">
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-sm sm:text-base font-sans font-bold text-white mb-1 line-clamp-1 group-hover:text-purple-300 transition-colors">
-                    {project.title}
-                  </h3>
+                  <div className="flex items-center justify-between mb-2">
+                    <h3 className="text-base font-semibold text-[#F5F5F5]">
+                      {project.title}
+                    </h3>
+                    <button
+                      onClick={() => setSelectedProject(project)}
+                      className="text-xs text-[#A72BC2] hover:underline cursor-pointer"
+                    >
+                      Details
+                    </button>
+                  </div>
 
-                  <p className="text-xs text-slate-400 mb-2.5 line-clamp-2 leading-relaxed font-sans">
+                  <p className="text-xs text-[#A1A1AA] mb-4 leading-relaxed line-clamp-3">
                     {project.shortDescription}
                   </p>
 
-                  {/* Tech Tags */}
-                  <div className="flex flex-wrap gap-1 mb-3">
+                  {/* Technology Tags */}
+                  <div className="flex flex-wrap gap-1.5 mb-5">
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2 py-0.5 rounded text-[10px] font-mono text-purple-300 bg-purple-500/10 border border-purple-500/20"
+                        className="px-2 py-0.5 rounded text-[11px] font-mono text-[#A1A1AA] bg-[#191A1F] border border-[#292A30]"
                       >
                         {tag}
                       </span>
@@ -291,30 +274,29 @@ const Projects = () => {
                   </div>
                 </div>
 
-                {/* Card Actions */}
-                <div className="pt-3 border-t border-white/10 grid grid-cols-2 gap-2">
+                {/* Action Buttons */}
+                <div className="pt-3 border-t border-[#292A30] grid grid-cols-2 gap-2">
                   <a
                     href={project.liveLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-1.5 py-1.5 sm:py-2 rounded-lg font-mono font-medium text-xs text-white bg-linear-to-r from-purple-600 to-indigo-600 hover:opacity-95 shadow-md shadow-purple-500/20 transition-all hover:scale-[1.02]"
+                    className="flex items-center justify-center gap-1.5 py-2 rounded-lg font-medium text-xs text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors"
                   >
                     <span>Live Demo</span>
                     <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>
-
                   <a
                     href={project.githubLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-1.5 py-1.5 sm:py-2 rounded-lg font-mono text-xs text-slate-300 hover:text-white dev-card border border-white/10 hover:border-purple-500/40 transition-all hover:scale-[1.02]"
+                    className="flex items-center justify-center gap-1.5 py-2 rounded-lg font-medium text-xs text-[#A1A1AA] hover:text-[#F5F5F5] bg-[#191A1F] border border-[#292A30] hover:border-[#A72BC2]/40 transition-colors"
                   >
-                    <svg className="w-3.5 h-3.5 text-slate-400" fill="currentColor" viewBox="0 0 24 24">
+                    <span>GitHub</span>
+                    <svg className="w-3 h-3" fill="currentColor" viewBox="0 0 24 24">
                       <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
                     </svg>
-                    <span>Source</span>
                   </a>
                 </div>
               </div>
@@ -322,119 +304,99 @@ const Projects = () => {
           ))}
         </div>
 
-      </div>
-
-      {/* ─── INTERACTIVE PROJECT DETAIL MODAL ────────────────────────────── */}
-      {selectedProject && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/85 backdrop-blur-xl animate-in fade-in duration-300"
-          onClick={() => setSelectedProject(null)}
-        >
+        {/* Clean Project Detail Modal */}
+        {selectedProject && (
           <div
-            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl dev-card border border-white/15 bg-[#070b1e]/98 p-6 sm:p-8 shadow-2xl transition-all duration-300 animate-in zoom-in-95"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+            onClick={() => setSelectedProject(null)}
           >
-            {/* Close Button */}
-            <button
-              onClick={() => setSelectedProject(null)}
-              className="absolute top-4 right-4 sm:top-6 sm:right-6 w-9 h-9 rounded-full dev-card flex items-center justify-center text-slate-400 hover:text-white transition-colors border border-white/10 z-20 cursor-pointer"
-              aria-label="Close project modal"
+            <div
+              className="bg-[#18191D] border border-[#292A30] rounded-2xl max-w-xl w-full p-5 sm:p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto"
+              onClick={(e) => e.stopPropagation()}
             >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
-              </svg>
-            </button>
+              {/* Close Button */}
+              <button
+                onClick={() => setSelectedProject(null)}
+                className="absolute top-4 right-4 p-1.5 rounded-lg bg-[#191A1F] border border-[#292A30] text-[#A1A1AA] hover:text-white transition-colors cursor-pointer"
+                aria-label="Close modal"
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
 
-            {/* Modal Image Preview */}
-            <div className="relative aspect-video w-full rounded-2xl overflow-hidden mb-6 border border-white/10 bg-[#090d24]">
-              <img
-                src={selectedProject.image}
-                alt={selectedProject.title}
-                className="w-full h-full object-cover object-top"
-              />
-              <div className="absolute inset-0 bg-linear-to-t from-[#070b1e] via-transparent to-transparent pointer-events-none" />
+              <div className="aspect-16/10 rounded-xl overflow-hidden bg-[#111214] border border-[#292A30] mb-4">
+                <img
+                  src={selectedProject.image}
+                  alt={selectedProject.title}
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
 
-              <div className="absolute top-4 left-4 flex gap-2">
-                <span className="px-3 py-1 rounded-full dev-card text-xs font-mono font-bold uppercase tracking-wider text-cyan-300 border border-white/10">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="px-2 py-0.5 rounded text-[10px] font-mono text-[#A72BC2] bg-[#A72BC2]/10 border border-[#A72BC2]/30">
                   {selectedProject.category}
                 </span>
+                <h3 className="text-lg font-bold text-[#F5F5F5]">
+                  {selectedProject.title}
+                </h3>
               </div>
-            </div>
 
-            {/* Title & Description */}
-            <div className="mb-6">
-              <h3 id="modal-title" className="text-2xl sm:text-3xl font-sans font-bold text-white mb-2">
-                {selectedProject.title}
-              </h3>
-              <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+              <p className="text-xs sm:text-sm text-[#A1A1AA] leading-relaxed mb-4">
                 {selectedProject.fullDescription}
               </p>
-            </div>
 
-            {/* Tech Stack Pills */}
-            <div className="mb-6">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Technologies Used</h4>
-              <div className="flex flex-wrap gap-2">
-                {selectedProject.tags.map((t) => (
+              <div className="mb-4">
+                <h4 className="text-xs font-semibold text-[#F5F5F5] uppercase tracking-wider mb-2">
+                  Key Features:
+                </h4>
+                <ul className="space-y-1.5 text-xs text-[#A1A1AA]">
+                  {selectedProject.features.map((feat, i) => (
+                    <li key={i} className="flex items-start gap-2">
+                      <span className="text-[#A72BC2] mt-0.5">•</span>
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="flex flex-wrap gap-1.5 mb-5">
+                {selectedProject.tags.map((tag) => (
                   <span
-                    key={t}
-                    className="px-3 py-1 rounded-lg text-xs font-mono font-semibold text-purple-300 bg-purple-500/10 border border-purple-500/25"
+                    key={tag}
+                    className="px-2 py-0.5 rounded text-[10px] font-mono text-[#A1A1AA] bg-[#191A1F] border border-[#292A30]"
                   >
-                    {t}
+                    {tag}
                   </span>
                 ))}
               </div>
+
+              <div className="grid grid-cols-2 gap-3 pt-3 border-t border-[#292A30]">
+                <a
+                  href={selectedProject.liveLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-1.5 py-2.5 rounded-lg font-semibold text-xs text-white bg-[#A72BC2] hover:bg-[#A72BC2]/90 transition-colors"
+                >
+                  <span>Open Live Demo</span>
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+                <a
+                  href={selectedProject.githubLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-1.5 py-2.5 rounded-lg font-medium text-xs text-[#A1A1AA] hover:text-[#F5F5F5] bg-[#191A1F] border border-[#292A30] hover:border-[#A72BC2]/40 transition-colors"
+                >
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
             </div>
-
-            {/* Verified Key Features */}
-            <div className="mb-8">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">Verified Project Features</h4>
-              <ul className="space-y-2">
-                {selectedProject.features.map((feature, i) => (
-                  <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-300 font-sans">
-                    <svg className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
-                    </svg>
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Action Bar */}
-            <div className="pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center gap-3">
-              <a
-                href={selectedProject.liveLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-mono font-bold text-sm text-white bg-linear-to-r from-purple-600 to-indigo-600 hover:opacity-95 shadow-md shadow-purple-500/20 transition-all"
-              >
-                <span>Launch Live Application</span>
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-              </a>
-
-              <a
-                href={selectedProject.githubLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-mono font-medium text-sm text-slate-200 hover:text-white dev-card border border-white/15 hover:border-purple-500/40 transition-all"
-              >
-                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                  <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                </svg>
-                <span>View GitHub Repository</span>
-              </a>
-            </div>
-
           </div>
-        </div>
-      )}
+        )}
 
+      </div>
     </section>
   );
 };

@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import Lenis from 'lenis';
 import Navbar from './components/Navbar';
+import SectionIndicator from './components/SectionIndicator';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -42,15 +43,18 @@ const App = () => {
   }, []);
 
   return (
-    <div className="bg-[#050814] min-h-screen text-slate-100 selection:bg-purple-500/30 selection:text-purple-200 relative">
+    <div className="bg-[#111214] min-h-screen text-[#F5F5F5] selection:bg-[#A72BC2]/30 selection:text-white relative font-sans">
+      {/* Right Side Slim Numbered Section Indicator (Desktop) */}
+      <SectionIndicator />
+
       {/* Main Content Hierarchy */}
       <div className="relative z-10">
         <Navbar />
         <main>
           <Hero />
           <About />
-          <Skills />
           <Projects />
+          <Skills />
           <Resume />
           <Education />
           <Contact />
