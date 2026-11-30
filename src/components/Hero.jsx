@@ -63,11 +63,22 @@ const Hero = () => {
           {/* Main Hero Column: Left-aligned and responsive */}
           <div className="w-full lg:col-span-8 flex flex-col items-start text-left">
             
+<<<<<<< HEAD
             {/* Status & Role Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#18191D] border border-[#292A30] mb-6">
               <span className="w-2 h-2 rounded-full bg-emerald-400" />
               <span className="text-xs font-mono text-[#A1A1AA]">
                 Available for Projects · Full-Stack Developer
+=======
+            {/* Developer Status Badge */}
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full dev-card w-fit mb-6 shadow-sm border border-white/10">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+              </span>
+              <span className="text-[11px] font-mono text-slate-300 tracking-wide">
+                Web Developer · Full-Stack Development
+>>>>>>> db3c5a0c0cf0433deb09471f39950017b0c570ce
               </span>
             </div>
 
